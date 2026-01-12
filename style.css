@@ -124,6 +124,7 @@ img {
     border-radius: 8px;
     background: var(--color-grey-700, #333);
     text-decoration: none;
+    transition: background-color 600ms ease-in-out, color 600ms ease-in-out;
 }
 
 .social-link:hover {
