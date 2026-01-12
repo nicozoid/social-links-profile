@@ -1,0 +1,148 @@
+:root {
+    /* Colors */
+    --grey-900: hsla(0, 0%, 8%, 1);
+    --grey-800: hsla(0, 0%, 12%, 1);
+    --grey-700: hsla(0, 0%, 20%, 1);
+    --white: hsla(0, 0%, 100%, 1);
+    --green: hsla(75, 94%, 57%, 1);
+
+    /* Spacing */
+    --spacing-500: 40px;
+    --spacing-300: 24px;
+    --spacing-200: 16px;
+    --spacing-150: 12px;
+    --spacing-100: 8px;
+    --spacing-50: 4px;
+
+    /* Font Sizes */
+    --text-preset-1: 24px;
+    --text-preset-2: 14px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    color: var(--white);
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--spacing-100);
+    background-color: var(--grey-900);
+}
+
+main {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.text-preset-1 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    /* Semi Bold */
+    font-size: var(--text-preset-1);
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-decoration: none;
+}
+
+.text-preset-2 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    /* Regular */
+    font-size: var(--text-preset-2);
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-decoration: none;
+}
+
+.text-preset-2-bold {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    /* Bold */
+    font-size: var(--text-preset-2);
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-decoration: none;
+}
+
+
+.highlight-text {
+    color: var(--green);
+  }
+  
+
+article {
+    display: flex;
+    width: 384px;
+    padding: var(--spacing-500, 40px);
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-300, 24px);
+    flex: 1 0 0;
+    border-radius: 12px;
+    background: var(--grey-800);
+}
+
+img {
+    width: 88px;
+    height: 88px;
+    border-radius: 999px;
+    /* background: url(<path-to-image>) lightgray 50% / cover no-repeat; */
+}
+
+.name-stack {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-50, 4px);
+}
+
+.button-stack {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-200, 16px);
+    align-self: stretch;
+}
+
+.social-link {
+    /* Badge container styles will go here */
+    /* e.g., background, padding, border, border-radius, etc. */
+    display: flex;
+    padding: var(--spacing-150, 12px);
+    justify-content: center;
+    align-items: center;
+    gap: var(--spacing-100, 8px);
+    align-self: stretch;
+    border-radius: 8px;
+    background: var(--color-grey-700, #333);
+    text-decoration: none;
+}
+
+.social-link:hover {
+    background: var(--green);
+    color: var(--grey-700);
+}
+
+.social-link .text-preset-2-bold {
+    color: inherit;
+}
+
+/* Mobile Styling */
+@media (max-width: 375px) {
+    /* Add mobile-specific styles here */
+    main {
+        padding: var(--spacing-300, 24px);
+    }
+
+    article {
+        width: 100%;
+    }
+}
