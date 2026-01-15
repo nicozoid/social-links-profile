@@ -1,6 +1,6 @@
 # Social links profile
 
-**[View live solution](https://nicozoid.github.io/social-links-prfile)**
+**[View live solution](https://nicozoid.github.io/social-links-profile)**
 
 This is a solution to a [challenge](https://www.frontendmentor.io/challenges/social-links-profile-UG32l9m6dQ) on Frontend Mentor.
 
